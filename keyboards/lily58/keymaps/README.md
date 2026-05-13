@@ -46,10 +46,13 @@ Each flash takes ~5 seconds once the Pro Micro is in bootloader mode.
 
 ## Flashing Instructions
 
-1. Connect the left half via USB (with both halves connected via TRRS)
-2. Run `./flash.sh <layout>`
-3. When the script says "Detecting bootloader...", press the physical reset button on the left half
-4. Wait for "avrdude done. Thank you."
+1. Connect both halves via TRRS cable
+2. Plug the left half into your computer via USB-C
+3. Run `./flash.sh hrm` (or `dedmods`)
+4. The script will compile the firmware and then wait for bootloader mode
+5. When you see "Detecting USB port, reset your controller now", press the physical reset button on the left half
+6. Wait for the flash to complete — you'll see "avrdude done. Thank you."
+7. Unplug and replug the keyboard to boot into the new firmware
 
 ## File Structure
 
@@ -69,6 +72,8 @@ flash.sh                                  — Flash script (repo root)
 ```
 
 ## Build from source
+
+`./flash.sh` automatically compiles before flashing. To compile without flashing:
 
 ```bash
 export PATH="/opt/homebrew/Cellar/avr-gcc@8/8.5.0_3/bin:$PATH"
