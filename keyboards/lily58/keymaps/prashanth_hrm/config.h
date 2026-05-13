@@ -1,0 +1,8 @@
+#pragma once
+
+#define TAPPING_TERM 280
+#define CHORDAL_HOLD
+#define PERMISSIVE_HOLD
+#define QUICK_TAP_TERM 0
+
+#define DYNAMIC_KEYMAP_LAYER_COUNT 4
